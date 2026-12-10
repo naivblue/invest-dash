@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:11:28+00:00",
+  "updated": "2026-12-10T10:19:51+00:00",
   "asof": "2026-12-09",
   "qqq": {
     "name": "QQQ",
@@ -13,16 +13,16 @@
     "asof": "2026-12-09"
   },
   "vix": {
-    "price": 20.73,
-    "chg_pct": -5.04
+    "price": 21.41,
+    "chg_pct": 3.28
   },
   "fear_greed": {
     "score": 28.8,
     "label": "공포",
-    "prev_close": 30.7,
-    "prev_week": 43.2,
-    "prev_month": 31.5,
-    "asof": "2026-12-09"
+    "prev_close": 28.8,
+    "prev_week": 41.9,
+    "prev_month": 37.4,
+    "asof": "2026-12-10"
   },
   "stage": {
     "n": 1,
@@ -141,35 +141,35 @@
     {
       "name": "USD/KRW",
       "unit": "₩",
-      "price": 1317.75,
-      "chg_pct": 0.46,
+      "price": 1321.12,
+      "chg_pct": 0.29,
       "high52": 1554.48,
       "low52": 1311.71,
-      "drawdown_pct": -15.2,
-      "rsi": 39.4,
-      "asof": "2026-12-09"
+      "drawdown_pct": -15.0,
+      "rsi": 42.3,
+      "asof": "2026-12-10"
     },
     {
       "name": "삼성전자",
       "unit": "₩",
-      "price": 182400.0,
-      "chg_pct": -2.46,
-      "high52": 355930.22,
-      "low52": 97998.37,
-      "drawdown_pct": -48.8,
-      "rsi": 42.7,
-      "asof": "2026-12-09"
+      "price": 186900.0,
+      "chg_pct": 2.47,
+      "high52": 355930.19,
+      "low52": 98290.9,
+      "drawdown_pct": -47.5,
+      "rsi": 44.7,
+      "asof": "2026-12-10"
     },
     {
       "name": "코스피",
       "unit": "",
-      "price": 5328.41,
-      "chg_pct": 2.0,
+      "price": 5351.09,
+      "chg_pct": 1.71,
       "high52": 9114.55,
       "low52": 3920.37,
-      "drawdown_pct": -41.5,
-      "rsi": 50.8,
-      "asof": "2026-12-08"
+      "drawdown_pct": -41.3,
+      "rsi": 51.3,
+      "asof": "2026-12-10"
     }
   ],
   "last_seen": {
