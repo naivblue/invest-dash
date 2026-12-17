@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-16T17:50:21+00:00",
-  "asof": "2026-12-16",
+  "updated": "2026-12-17T02:17:06+00:00",
+  "asof": "2026-12-15",
   "qqq": {
     "name": "QQQ",
     "unit": "$",
-    "price": 634.27,
-    "chg_pct": 1.23,
+    "price": 626.53,
+    "chg_pct": -0.83,
     "high52": 759.66,
     "low52": 557.09,
-    "drawdown_pct": -16.5,
-    "rsi": 42.4,
-    "asof": "2026-12-16"
+    "drawdown_pct": -17.5,
+    "rsi": 39.2,
+    "asof": "2026-12-15"
   },
   "vix": {
-    "price": 24.25,
-    "chg_pct": -4.53
+    "price": 23.77,
+    "chg_pct": -6.42
   },
   "fear_greed": {
-    "score": 21.6,
+    "score": 22.6,
     "label": "극단적 공포",
     "prev_close": 22.1,
     "prev_week": 27.9,
@@ -64,13 +64,13 @@
   "qld": {
     "name": "QLD (2x)",
     "unit": "$",
-    "price": 67.73,
-    "chg_pct": 2.51,
+    "price": 66.07,
+    "chg_pct": -1.75,
     "high52": 100.77,
     "low52": 57.11,
-    "drawdown_pct": -32.8,
-    "rsi": 41.2,
-    "asof": "2026-12-16"
+    "drawdown_pct": -34.4,
+    "rsi": 38.1,
+    "asof": "2026-12-15"
   },
   "triggers": {
     "-10": 683.69,
@@ -86,45 +86,45 @@
     {
       "name": "QQQ",
       "unit": "$",
-      "price": 634.27,
-      "chg_pct": 1.23,
+      "price": 626.53,
+      "chg_pct": -0.83,
       "high52": 759.66,
       "low52": 557.09,
-      "drawdown_pct": -16.5,
-      "rsi": 42.4,
-      "asof": "2026-12-16"
+      "drawdown_pct": -17.5,
+      "rsi": 39.2,
+      "asof": "2026-12-15"
     },
     {
       "name": "QLD (2x)",
       "unit": "$",
-      "price": 67.73,
-      "chg_pct": 2.51,
+      "price": 66.07,
+      "chg_pct": -1.75,
       "high52": 100.77,
       "low52": 57.11,
-      "drawdown_pct": -32.8,
-      "rsi": 41.2,
-      "asof": "2026-12-16"
+      "drawdown_pct": -34.4,
+      "rsi": 38.1,
+      "asof": "2026-12-15"
     },
     {
       "name": "S&P 500",
       "unit": "",
-      "price": 6947.16,
-      "chg_pct": 0.78,
+      "price": 6974.08,
+      "chg_pct": 1.17,
       "high52": 7818.93,
       "low52": 6343.72,
-      "drawdown_pct": -11.1,
-      "rsi": 34.6,
+      "drawdown_pct": -10.8,
+      "rsi": 36.2,
       "asof": "2026-12-16"
     },
     {
       "name": "나스닥",
       "unit": "",
-      "price": 23302.14,
-      "chg_pct": 0.85,
+      "price": 23448.5,
+      "chg_pct": 1.48,
       "high52": 27599.79,
       "low52": 20794.64,
-      "drawdown_pct": -15.6,
-      "rsi": 40.0,
+      "drawdown_pct": -15.0,
+      "rsi": 41.7,
       "asof": "2026-12-16"
     },
     {
@@ -141,35 +141,35 @@
     {
       "name": "USD/KRW",
       "unit": "₩",
-      "price": 1356.52,
-      "chg_pct": 2.52,
+      "price": 1349.28,
+      "chg_pct": 0.63,
       "high52": 1554.48,
       "low52": 1311.71,
-      "drawdown_pct": -12.7,
-      "rsi": 65.2,
-      "asof": "2026-12-16"
+      "drawdown_pct": -13.2,
+      "rsi": 62.4,
+      "asof": "2026-12-17"
     },
     {
       "name": "삼성전자",
       "unit": "₩",
-      "price": 171700.0,
-      "chg_pct": -2.17,
-      "high52": 355930.22,
+      "price": 177700.0,
+      "chg_pct": 2.13,
+      "high52": 355930.19,
       "low52": 100241.12,
-      "drawdown_pct": -51.8,
-      "rsi": 37.6,
-      "asof": "2026-12-15"
+      "drawdown_pct": -50.1,
+      "rsi": 42.3,
+      "asof": "2026-12-17"
     },
     {
       "name": "코스피",
       "unit": "",
-      "price": 5010.04,
-      "chg_pct": -2.36,
+      "price": 5142.92,
+      "chg_pct": 2.65,
       "high52": 9114.55,
       "low52": 3994.51,
-      "drawdown_pct": -45.0,
-      "rsi": 43.5,
-      "asof": "2026-12-15"
+      "drawdown_pct": -43.6,
+      "rsi": 47.3,
+      "asof": "2026-12-17"
     }
   ],
   "last_seen": {
