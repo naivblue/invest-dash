@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:42:23+00:00",
+  "updated": "2026-12-19T01:12:26+00:00",
   "asof": "2026-12-17",
   "qqq": {
     "name": "QQQ",
@@ -13,11 +13,11 @@
     "asof": "2026-12-17"
   },
   "vix": {
-    "price": 20.76,
-    "chg_pct": 1.86
+    "price": 17.39,
+    "chg_pct": -14.67
   },
   "fear_greed": {
-    "score": 33.9,
+    "score": 40.4,
     "label": "공포",
     "prev_close": 32.0,
     "prev_week": 27.8,
@@ -108,53 +108,53 @@
     {
       "name": "S&P 500",
       "unit": "",
-      "price": 7196.6,
-      "chg_pct": 3.19,
+      "price": 7301.33,
+      "chg_pct": 1.46,
       "high52": 7818.93,
       "low52": 6343.72,
-      "drawdown_pct": -8.0,
-      "rsi": 47.6,
-      "asof": "2026-12-17"
+      "drawdown_pct": -6.6,
+      "rsi": 51.9,
+      "asof": "2026-12-18"
     },
     {
       "name": "나스닥",
       "unit": "",
-      "price": 24420.18,
-      "chg_pct": 4.14,
+      "price": 24888.18,
+      "chg_pct": 1.92,
       "high52": 27599.79,
       "low52": 20794.64,
-      "drawdown_pct": -11.5,
-      "rsi": 51.7,
-      "asof": "2026-12-17"
+      "drawdown_pct": -9.8,
+      "rsi": 55.7,
+      "asof": "2026-12-18"
     },
     {
       "name": "미국 10년물(%)",
       "unit": "",
-      "price": 4.97,
-      "chg_pct": 0.08,
+      "price": 4.98,
+      "chg_pct": 0.16,
       "high52": 5.31,
       "low52": 3.96,
       "drawdown_pct": -6.3,
-      "rsi": 51.1,
+      "rsi": 51.5,
       "asof": "2026-12-18"
     },
     {
       "name": "USD/KRW",
       "unit": "₩",
-      "price": 1344.83,
-      "chg_pct": -0.62,
+      "price": 1344.02,
+      "chg_pct": 0.39,
       "high52": 1554.48,
       "low52": 1311.71,
       "drawdown_pct": -13.5,
-      "rsi": 57.9,
-      "asof": "2026-12-18"
+      "rsi": 56.7,
+      "asof": "2026-12-19"
     },
     {
       "name": "삼성전자",
       "unit": "₩",
       "price": 178100.0,
       "chg_pct": -0.5,
-      "high52": 355930.19,
+      "high52": 355930.22,
       "low52": 100241.12,
       "drawdown_pct": -50.0,
       "rsi": 42.9,
@@ -163,13 +163,13 @@
     {
       "name": "코스피",
       "unit": "",
-      "price": 5150.48,
-      "chg_pct": -0.06,
+      "price": 5153.66,
+      "chg_pct": 2.26,
       "high52": 9114.55,
       "low52": 3994.51,
       "drawdown_pct": -43.5,
-      "rsi": 47.7,
-      "asof": "2026-12-18"
+      "rsi": 47.8,
+      "asof": "2026-12-17"
     }
   ],
   "last_seen": {
