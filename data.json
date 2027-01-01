@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:40:05+00:00",
+  "updated": "2027-01-01T15:39:58+00:00",
   "asof": "2026-12-31",
   "qqq": {
     "name": "QQQ",
@@ -17,12 +17,12 @@
     "chg_pct": 5.17
   },
   "fear_greed": {
-    "score": 40.8,
+    "score": 40.7,
     "label": "공포",
-    "prev_close": 44.4,
+    "prev_close": 40.8,
     "prev_week": 52.4,
-    "prev_month": 30.0,
-    "asof": "2026-12-31"
+    "prev_month": 32.5,
+    "asof": "2027-01-01"
   },
   "stage": {
     "n": 1,
@@ -141,20 +141,20 @@
     {
       "name": "USD/KRW",
       "unit": "₩",
-      "price": 1333.61,
-      "chg_pct": 0.23,
+      "price": 1326.8,
+      "chg_pct": -0.51,
       "high52": 1554.48,
       "low52": 1311.71,
-      "drawdown_pct": -14.2,
-      "rsi": 50.2,
-      "asof": "2026-12-31"
+      "drawdown_pct": -14.6,
+      "rsi": 45.8,
+      "asof": "2027-01-01"
     },
     {
       "name": "삼성전자",
       "unit": "₩",
       "price": 176100.0,
       "chg_pct": -2.76,
-      "high52": 355930.22,
+      "high52": 355930.19,
       "low52": 103654.0,
       "drawdown_pct": -50.5,
       "rsi": 43.2,
